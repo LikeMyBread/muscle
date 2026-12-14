@@ -1,4 +1,5 @@
 import type { StructureDetails } from '../types/node';
+import { resolveAtlasStructureDetails } from './atlasStructureDetails';
 
 /** Verified Wikipedia URLs — checked by scripts/verify-anatomy-links.mjs */
 export const STRUCTURE_DETAILS_BY_ID: Record<string, StructureDetails> = {
@@ -473,16 +474,186 @@ export const STRUCTURE_DETAILS_BY_ID: Record<string, StructureDetails> = {
     latinName: 'Musculus subscapularis',
     wikipediaUrl: 'https://en.wikipedia.org/wiki/Subscapularis_muscle',
   },
-};
-
-export const ATLAS_REFERENCE_DETAILS: StructureDetails = {
-  definition: 'Reference detail in Full body atlas. Study curated structures in a module tab for reps.',
+  // Head, face, and deep atlas supplement structures (Wikipedia-sourced)
+  bone_mandible: {
+    definition: "The mandible (lower jaw or jawbone) is the largest, strongest, and only movable bone of the human skull, forming the lower jaw and holding the lower teeth in place.",
+    latinName: "Mandibula",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Mandible",
+  },
+  bone_maxilla: {
+    definition: "The maxilla is the upper fixed bone of the jaw formed from the fusion of two maxillary bones; in humans, it holds the upper teeth and forms the front of the hard palate.",
+    latinName: "Maxilla",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Maxilla",
+  },
+  bone_nasal: {
+    definition: "The nasal bones are two small oblong bones, varying in size and form in different individuals; they are placed side by side at the middle and upper part of the face and by their junction, form the bridge of the upper one third of the nose.",
+    latinName: "Os nasale",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Nasal_bone",
+  },
+  bone_zygomatic: {
+    definition: "In the human skull, the zygomatic bone, also called cheekbone or malar bone, is a paired irregular bone, situated at the upper and lateral part of the face and forming part of the lateral wall and floor of the orbit, of the temporal fossa and the infratemporal fossa.",
+    latinName: "Os zygomaticum",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Zygomatic_bone",
+  },
+  bone_hyoid: {
+    definition: "The hyoid bone, also known as the lingual bone or the tongue-bone, is a horseshoe-shaped bone situated in the anterior midline of the neck between the chin and the thyroid cartilage. At rest, it lies between the base of the mandible and the third cervical vertebra.",
+    latinName: "Os hyoideum",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Hyoid_bone",
+  },
+  muscle_frontalis: {
+    definition: "The frontalis muscle is a muscle which covers parts of the forehead of the skull. Some sources consider the frontalis muscle to be a distinct muscle.",
+    latinName: "Venter frontalis musculi occipitofrontalis",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Frontalis_muscle",
+  },
+  muscle_masseter: {
+    definition: "The masseter is one of the primary muscles of mastication, running from the zygomatic arch to the mandible to elevate the jaw during chewing.",
+    latinName: "Musculus masseter",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Masseter_muscle",
+  },
+  muscle_temporalis: {
+    definition: "In anatomy, the temporalis muscle, also known as the temporal muscle, is one of the muscles of mastication (chewing).",
+    latinName: "Musculus temporalis",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Temporalis_muscle",
+  },
+  muscle_platysma: {
+    definition: "The platysma muscle or platysma is a superficial muscle of the human neck that overlaps the sternocleidomastoid muscle. It covers the anterior surface of the neck superficially.",
+    latinName: "Platysma",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Platysma_muscle",
+  },
+  muscle_zygomaticus_major: {
+    definition: "The zygomaticus major muscle is a muscle of the face. It arises from either zygomatic arch (cheekbone); it inserts at the corner of the mouth.",
+    latinName: "Musculus zygomaticus major",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Zygomaticus_major_muscle",
+  },
+  muscle_zygomaticus_minor: {
+    definition: "The zygomaticus minor muscle is a muscle of facial expression. It originates from the zygomatic bone, lateral to the rest of the levator labii superioris muscle, and inserts into the outer part of the upper lip.",
+    latinName: "Musculus zygomaticus minor",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Zygomaticus_minor_muscle",
+  },
+  muscle_orbicularis_oris: {
+    definition: "In human anatomy, the orbicularis oris muscle is a complex of muscles in the lips that encircles the mouth.",
+    latinName: "Musculus orbicularis oris",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Orbicularis_oris_muscle",
+  },
+  muscle_orbicularis_oculi: {
+    definition: "The orbicularis oculi is a sphincter-like muscle in the face that closes the eyelids.",
+    latinName: "Musculus orbicularis oculi",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle",
+  },
+  muscle_mentalis: {
+    definition: "The mentalis muscle is a paired central muscle of the lower lip, situated at the tip of the chin. It originates from the mentum of the mandible, and inserts into the soft tissue of the chin.",
+    latinName: "Musculus mentalis",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Mentalis",
+  },
+  muscle_nasalis: {
+    definition: "The nasalis muscle is a sphincter-like muscle of the nose. It has a transverse part and an alar part.",
+    latinName: "Musculus nasalis",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Nasalis_muscle",
+  },
+  muscle_depressor_anguli_oris: {
+    definition: "The depressor anguli oris muscle (triangularis muscle) is a facial muscle. It originates from the mandible and inserts into the angle of the mouth.",
+    latinName: "Musculus depressor anguli oris",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Depressor_anguli_oris_muscle",
+  },
+  muscle_levator_labii_superioris: {
+    definition: "The levator labii superioris is a muscle of the human body used in facial expression. It is a broad sheet, the origin of which extends from the side of the nose to the zygomatic bone.",
+    latinName: "Musculus levator labii superioris",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Levator_labii_superioris",
+  },
+  muscle_risorius: {
+    definition: "The risorius muscle is a highly variable muscle of facial expression. It has numerous and very variable origins, and inserts into the angle of the mouth.",
+    latinName: "Musculus risorius",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Risorius",
+  },
+  muscle_bucinator: {
+    definition: "The buccinator is a thin quadrilateral muscle occupying the space between the maxilla and the mandible at the side of the face, forming the anterior part of the cheek and the lateral wall of the oral cavity.",
+    latinName: "Musculus buccinator",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Bucinator_muscle",
+  },
+  muscle_corrugator_supercilii: {
+    definition: "The corrugator supercilii muscle is a small, narrow, pyramidal muscle of the face. It arises from the medial end of the superciliary arch; it inserts into the deep surface of the skin of the eyebrow.",
+    latinName: "Musculus corrugator supercilii",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Corrugator_supercilii_muscle",
+  },
+  muscle_depressor_labii_superioris: {
+    definition: "The depressor labii inferioris is a facial muscle of the chin and lower lip that draws the lower lip downward and slightly outward.",
+    latinName: "Musculus depressor labii inferioris",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Depressor_labii_inferioris_muscle",
+  },
+  muscle_depressor_septi_nasi: {
+    definition: "The depressor septi nasi muscle is a muscle of the face. It connects the incisive fossa of the maxilla and the orbicularis oris muscle to the nasal septum of the nose.",
+    latinName: "Musculus depressor septi nasi",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Depressor_septi_nasi_muscle",
+  },
+  muscle_levator_anguli_oris: {
+    definition: "The levator anguli oris (caninus) is a facial muscle of the mouth arising from the canine fossa, immediately below the infraorbital foramen. It elevates angle of mouth medially.",
+    latinName: "Musculus levator anguli oris",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Levator_anguli_oris",
+  },
+  muscle_levator_nasolabialis: {
+    definition: "The levator labii superioris alaeque nasi is a facial muscle running from the frontal process of the maxilla to the nostril and upper lip, flaring the nostril and elevating the upper lip.",
+    latinName: "Musculus levator labii superioris alaeque nasi",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Levator_labii_superioris_alaeque_nasi_muscle",
+  },
+  muscle_procerus: {
+    definition: "The procerus muscle is a small pyramidal muscle in the glabella. It is involved in facial expressions such as frowning and those associated with attentional control, and it indirectly helps shield the eyes from bright light.",
+    latinName: "Musculus procerus",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Procerus_muscle",
+  },
+  muscle_piriformis: {
+    definition: "The piriformis muscle is a flat, pyramidally-shaped muscle in the gluteal region of the lower limbs. It is one of the six muscles in the lateral rotator group.",
+    latinName: "Musculus piriformis",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Piriformis_muscle",
+  },
+  muscle_gemellus_superior: {
+    definition: "The gemelli muscles are the inferior gemellus muscle and the superior gemellus muscle, two small accessory fasciculi to the tendon of the internal obturator muscle.",
+    latinName: "Musculus gemellus superior",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Gemelli_muscles",
+  },
+  muscle_gemellus_inferior: {
+    definition: "The gemelli muscles are the inferior gemellus muscle and the superior gemellus muscle, two small accessory fasciculi to the tendon of the internal obturator muscle.",
+    latinName: "Musculus gemellus inferior",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Gemelli_muscles",
+  },
+  muscle_quadratus_femoris: {
+    definition: "The quadratus femoris is a flat, quadrilateral skeletal muscle. Located on the posterior side of the hip joint, it is a strong external rotator and adductor of the thigh, but also acts to stabilize the femoral head in the acetabulum.",
+    latinName: "Musculus quadratus femoris",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle",
+  },
+  muscle_obturator_internus: {
+    definition: "The internal obturator muscle or obturator internus muscle originates on the medial surface of the obturator membrane, the ischium near the membrane, and the rim of the pubis. It exits the pelvic cavity through the lesser sciatic foramen.",
+    latinName: "Musculus obturatorius internus",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Internal_obturator_muscle",
+  },
+  muscle_soleus: {
+    definition: "The soleus is a powerful muscle in the back of the lower leg (calf), running from just below the knee to the heel and working with the gastrocnemius in standing and walking.",
+    latinName: "Musculus soleus",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Soleus_muscle",
+  },
+  muscle_gracilis: {
+    definition: "The gracilis muscle is the most superficial muscle on the medial side of the thigh. It is thin, flattened and broad above (proximal); narrow and tapered below (distal).",
+    latinName: "Musculus gracilis",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Gracilis_muscle",
+  },
+  muscle_sartorius: {
+    definition: "The sartorius muscle, historically known as couturier, is the longest muscle in the human body. It is a long, thin, superficial muscle that runs down the length of the thigh in the anterior compartment.",
+    latinName: "Musculus sartorius",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Sartorius_muscle",
+  },
+  muscle_splenius_capitis: {
+    definition: "The splenius capitis is a broad, straplike muscle in the back of the neck. It pulls on the base of the skull from the vertebrae in the neck and upper thorax.",
+    latinName: "Musculus splenius capitis",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Splenius_capitis_muscle",
+  },
+  muscle_omohyoid: {
+    definition: "The omohyoid muscle is a muscle in the neck. It is one of the infrahyoid muscles.",
+    latinName: "Musculus omohyoideus",
+    wikipediaUrl: "https://en.wikipedia.org/wiki/Omohyoid_muscle",
+  },
 };
 
 export function getStructureDetails(nodeId: string, displayName: string): StructureDetails {
-  return (
-    STRUCTURE_DETAILS_BY_ID[nodeId] ?? {
-      definition: `Reference structure: ${displayName}. Visible in Full body for context.`,
-    }
-  );
+  const direct = STRUCTURE_DETAILS_BY_ID[nodeId];
+  if (direct) return direct;
+  return resolveAtlasStructureDetails(nodeId, displayName, STRUCTURE_DETAILS_BY_ID);
 }

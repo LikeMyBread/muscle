@@ -1,6 +1,7 @@
 import { memo, useEffect, useRef } from 'react';
 import { useMuscleStore } from '../store/useMuscleStore';
 import { getNodeById } from '../curriculum';
+import { formatStructureDisplayName } from '../curriculum/atlasStructureDetails';
 import './StructureInfoBox.css';
 
 function StructureInfoBoxComponent() {
@@ -42,7 +43,7 @@ function StructureInfoBoxComponent() {
     return null;
   }
 
-  const name = node.name;
+  const name = formatStructureDisplayName(node.name);
   const details = node.details;
   const definition = details?.definition;
   const latinName = details?.latinName;

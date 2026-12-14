@@ -32,6 +32,27 @@ describe('StructureInfoBox Component', () => {
     );
   });
 
+  it('renders cleaned display names, Wikipedia descriptions, and links for atlas nodes', () => {
+    useMuscleStore.setState({ focusedNodeId: 'atlas_fibula_r_a2845080' });
+    const { rerender } = render(<StructureInfoBox />);
+
+    expect(screen.getByTestId('infobox-title')).toHaveTextContent('Fibula');
+    expect(screen.getByTestId('infobox-blurb').textContent).not.toMatch(/Reference detail|module tab/i);
+    expect(screen.getByTestId('infobox-wiki-link')).toHaveAttribute(
+      'href',
+      'https://en.wikipedia.org/wiki/Fibula',
+    );
+
+    useMuscleStore.setState({ focusedNodeId: 'muscle_soleus' });
+    rerender(<StructureInfoBox />);
+    expect(screen.getByTestId('infobox-title')).toHaveTextContent('Soleus');
+    expect(screen.getByTestId('infobox-blurb').textContent).not.toMatch(/Reference structure/i);
+    expect(screen.getByTestId('infobox-wiki-link')).toHaveAttribute(
+      'href',
+      'https://en.wikipedia.org/wiki/Soleus_muscle',
+    );
+  });
+
   it('clears both focusedNodeId and selectedNodeId, closes the box, and preserves camera when close button is clicked', () => {
     const initialResetNonce = useMuscleStore.getState().cameraResetNonce;
     useMuscleStore.getState().focusStructure('muscle_biceps_brachii');

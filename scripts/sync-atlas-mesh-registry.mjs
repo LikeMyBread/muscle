@@ -103,7 +103,7 @@ const body = `/**
  * Regenerate: npm run muscle:sync-atlas-registry
  */
 import type { MuscleMemoryNode } from '../types/node';
-import { ATLAS_REFERENCE_DETAILS } from './structureDetailsCatalog';
+import { getStructureDetails } from './structureDetailsCatalog';
 
 export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
 ${atlasMeshes
@@ -121,7 +121,7 @@ ${atlasMeshes
     isSurfaceForm: false,
     primitiveShape: ${JSON.stringify(shape)},
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails(${JSON.stringify(mesh.nodeId)}, ${JSON.stringify(name)}),
   }`;
   })
   .join(',\n')}

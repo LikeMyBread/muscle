@@ -4,7 +4,7 @@
  * Regenerate: npm run muscle:sync-atlas-registry
  */
 import type { MuscleMemoryNode } from '../types/node';
-import { ATLAS_REFERENCE_DETAILS } from './structureDetailsCatalog';
+import { getStructureDetails } from './structureDetailsCatalog';
 
 export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
   {
@@ -16,7 +16,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_abductor_digiti_minimi_of_foot_r_b4068044", "Abductor digiti minimi of foot.r"),
   },
   {
     id: "atlas_abductor_digiti_minimi_r_84af0e15",
@@ -27,7 +27,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_abductor_digiti_minimi_r_84af0e15", "Abductor digiti minimi.r"),
   },
   {
     id: "atlas_abductor_hallucis_on_medial_process__cce19eb1",
@@ -38,7 +38,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_abductor_hallucis_on_medial_process__cce19eb1", "Abductor hallucis on medial process of calcaneal tuberosity.001"),
   },
   {
     id: "atlas_abductor_hallucis_on_medial_process__546add5e",
@@ -49,7 +49,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_abductor_hallucis_on_medial_process__546add5e", "Abductor hallucis on medial process of calcaneal tuberosity.002"),
   },
   {
     id: "atlas_abductor_hallucis_on_medial_process__0a26498e",
@@ -60,7 +60,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_abductor_hallucis_on_medial_process__0a26498e", "Abductor hallucis on medial process of calcaneal tuberosity.r"),
   },
   {
     id: "atlas_abductor_pollicis_brevis_r_8386f8e0",
@@ -71,7 +71,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_abductor_pollicis_brevis_r_8386f8e0", "Abductor pollicis brevis.r"),
   },
   {
     id: "atlas_abductor_pollicis_longus_radioulnar__68ab100b",
@@ -82,7 +82,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_abductor_pollicis_longus_radioulnar__68ab100b", "Abductor pollicis longus-Radioulnar insertion.r"),
   },
   {
     id: "atlas_acromial_head_of_deltoid_muscle_scap_18d4e450",
@@ -93,7 +93,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_acromial_head_of_deltoid_muscle_scap_18d4e450", "Acromial head of deltoid muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_adductor_brevis_r_850d5b06",
@@ -104,7 +104,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_adductor_brevis_r_850d5b06", "Adductor brevis.r"),
   },
   {
     id: "atlas_adductor_longus_pubic_insertion_r_3d05294d",
@@ -115,7 +115,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_adductor_longus_pubic_insertion_r_3d05294d", "Adductor longus-Pubic insertion.r"),
   },
   {
     id: "atlas_adductor_magnus_on_medial_lip_of_lin_03f3f255",
@@ -126,7 +126,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_adductor_magnus_on_medial_lip_of_lin_03f3f255", "Adductor magnus on medial lip of linea aspera.r"),
   },
   {
     id: "atlas_adductor_magnus_ischiatic_insertion__638c2fdf",
@@ -137,7 +137,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_adductor_magnus_ischiatic_insertion__638c2fdf", "Adductor magnus-Ischiatic insertion.r"),
   },
   {
     id: "atlas_adductor_magnus_r_1839bfc2",
@@ -148,7 +148,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_adductor_magnus_r_1839bfc2", "Adductor magnus.r"),
   },
   {
     id: "atlas_adductor_minimus_r_a205dd44",
@@ -159,7 +159,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_adductor_minimus_r_a205dd44", "Adductor minimus.r"),
   },
   {
     id: "atlas_adductor_pollicis_brevis_ending_r_f73b386a",
@@ -170,7 +170,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_adductor_pollicis_brevis_ending_r_f73b386a", "Adductor pollicis brevis-Ending.r"),
   },
   {
     id: "atlas_adductor_pollicis_longus_r_8bed6af8",
@@ -181,7 +181,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_adductor_pollicis_longus_r_8bed6af8", "Adductor pollicis longus.r"),
   },
   {
     id: "atlas_anconeus_muscle_humeral_insertion_r_241c9c19",
@@ -192,7 +192,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_anconeus_muscle_humeral_insertion_r_241c9c19", "Anconeus muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_anconeus_muscle_ulnar_insertion_r_92b0e819",
@@ -203,7 +203,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_anconeus_muscle_ulnar_insertion_r_92b0e819", "Anconeus muscle-Ulnar insertion.r"),
   },
   {
     id: "atlas_anconeus_muscle_r_357c2d66",
@@ -214,7 +214,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_anconeus_muscle_r_357c2d66", "Anconeus muscle.r"),
   },
   {
     id: "atlas_anterior_belly_of_digastric_muscle_r_ceb7dc2c",
@@ -225,7 +225,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_anterior_belly_of_digastric_muscle_r_ceb7dc2c", "Anterior belly of digastric muscle.r"),
   },
   {
     id: "atlas_ascending_part_of_trapezius_muscle_a_24ed9b10",
@@ -236,7 +236,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_ascending_part_of_trapezius_muscle_a_24ed9b10", "Ascending part of trapezius muscle-Acromial insertion.r"),
   },
   {
     id: "atlas_ascending_part_of_trapezius_muscle_c_b5761ded",
@@ -247,7 +247,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_ascending_part_of_trapezius_muscle_c_b5761ded", "Ascending part of trapezius muscle-Clavicular insertion.r"),
   },
   {
     id: "atlas_ascending_part_of_trapezius_muscle_s_7fbfcfe8",
@@ -258,7 +258,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_ascending_part_of_trapezius_muscle_s_7fbfcfe8", "Ascending part of trapezius muscle-Spinal insertion.r"),
   },
   {
     id: "atlas_biceps_brachii_muscle_radial_inserti_5a9942a5",
@@ -269,7 +269,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_biceps_brachii_muscle_radial_inserti_5a9942a5", "Biceps brachii muscle-Radial insertion.r"),
   },
   {
     id: "atlas_brachialis_anterior_muscle_humeral_i_5bacb069",
@@ -280,7 +280,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_brachialis_anterior_muscle_humeral_i_5bacb069", "Brachialis anterior muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_brachialis_muscle_ulnar_insertion_r_ee7c1b98",
@@ -291,7 +291,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_brachialis_muscle_ulnar_insertion_r_ee7c1b98", "Brachialis muscle-Ulnar insertion.r"),
   },
   {
     id: "atlas_bracioradialis_muscle_humeral_insert_03bc4dad",
@@ -302,7 +302,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_bracioradialis_muscle_humeral_insert_03bc4dad", "Bracioradialis muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_c1_28c27031",
@@ -313,7 +313,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_c1_28c27031", "C1"),
   },
   {
     id: "atlas_c2_cb7d29f4",
@@ -324,7 +324,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_c2_cb7d29f4", "C2"),
   },
   {
     id: "atlas_c3_0371438f",
@@ -335,7 +335,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_c3_0371438f", "C3"),
   },
   {
     id: "atlas_c4_aaa025b3",
@@ -346,7 +346,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_c4_aaa025b3", "C4"),
   },
   {
     id: "atlas_c5_fbeff728",
@@ -357,7 +357,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_c5_fbeff728", "C5"),
   },
   {
     id: "atlas_c6_742fbe77",
@@ -368,7 +368,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_c6_742fbe77", "C6"),
   },
   {
     id: "atlas_c7_a838e585",
@@ -379,7 +379,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_c7_a838e585", "C7"),
   },
   {
     id: "atlas_clavicular_part_of_deltoid_muscle_cl_5b15cb2b",
@@ -390,7 +390,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_clavicular_part_of_deltoid_muscle_cl_5b15cb2b", "Clavicular part of deltoid muscle-Clavicular insertion.r"),
   },
   {
     id: "atlas_coccygeus_muscle_r_c7b9df83",
@@ -401,7 +401,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_coccygeus_muscle_r_c7b9df83", "Coccygeus muscle.r"),
   },
   {
     id: "atlas_coracobrachialis_muscle_r_72c7cf3f",
@@ -412,7 +412,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_coracobrachialis_muscle_r_72c7cf3f", "Coracobrachialis muscle.r"),
   },
   {
     id: "atlas_coracoradialis_muscle_humeral_insert_29c7e833",
@@ -423,7 +423,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_coracoradialis_muscle_humeral_insert_29c7e833", "Coracoradialis muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_deep_head_of_flexor_pollicis_brevis__ba2ee757",
@@ -434,7 +434,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_deep_head_of_flexor_pollicis_brevis__ba2ee757", "Deep head of flexor pollicis brevis on 1st metacarpal bone"),
   },
   {
     id: "atlas_deep_head_of_flexor_pollicis_brevis__cab92951",
@@ -445,7 +445,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_deep_head_of_flexor_pollicis_brevis__cab92951", "Deep head of flexor pollicis brevis on 1st metacarpal bone.001"),
   },
   {
     id: "atlas_deep_head_of_flexor_pollicis_brevis__1db8d6a1",
@@ -456,7 +456,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_deep_head_of_flexor_pollicis_brevis__1db8d6a1", "Deep head of flexor pollicis brevis on tubercle of trapeziu"),
   },
   {
     id: "atlas_deep_head_of_flexor_pollicis_brevis__a3e3e1a8",
@@ -467,7 +467,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_deep_head_of_flexor_pollicis_brevis__a3e3e1a8", "Deep head of flexor pollicis brevis on tubercle of trapezium"),
   },
   {
     id: "atlas_deep_head_of_prontaor_teres_muscle_r_5384bfe5",
@@ -478,7 +478,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_deep_head_of_prontaor_teres_muscle_r_5384bfe5", "Deep head of prontaor teres muscle.r"),
   },
   {
     id: "atlas_deltoid_muscle_humeral_insertion_r_ed353102",
@@ -489,7 +489,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_deltoid_muscle_humeral_insertion_r_ed353102", "Deltoid muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_diaphragm_19a78b66",
@@ -500,7 +500,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_diaphragm_19a78b66", "Diaphragm"),
   },
   {
     id: "atlas_dorsal_interossei_muscles_of_foot_r_406f82c4",
@@ -511,7 +511,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_dorsal_interossei_muscles_of_foot_r_406f82c4", "Dorsal interossei muscles of foot.r"),
   },
   {
     id: "atlas_dorsal_parts_of_lateral_intertransve_2a29fdec",
@@ -522,7 +522,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_dorsal_parts_of_lateral_intertransve_2a29fdec", "Dorsal parts of lateral intertransversarii lumborum muscles.r"),
   },
   {
     id: "atlas_erector_spinae_muscles_iliac_inserti_bfc50f21",
@@ -533,7 +533,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_erector_spinae_muscles_iliac_inserti_bfc50f21", "Erector spinae muscles-Iliac insertions.r"),
   },
   {
     id: "atlas_ethmoid_bone_e17c8931",
@@ -544,7 +544,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_ethmoid_bone_e17c8931", "Ethmoid bone"),
   },
   {
     id: "atlas_extensor_carpi_radialis_brevis_r_d2f5b38c",
@@ -555,7 +555,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_carpi_radialis_brevis_r_d2f5b38c", "Extensor carpi radialis brevis.r"),
   },
   {
     id: "atlas_extensor_carpi_radialis_longus_muscl_fc86fba9",
@@ -566,7 +566,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_carpi_radialis_longus_muscl_fc86fba9", "Extensor carpi radialis longus muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_extensor_carpi_ulnaris_ulnar_inserti_fa08eb53",
@@ -577,7 +577,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_carpi_ulnaris_ulnar_inserti_fa08eb53", "Extensor carpi ulnaris-Ulnar insertion.r"),
   },
   {
     id: "atlas_extensor_digiti_minimi_r_a77e7b69",
@@ -588,7 +588,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_digiti_minimi_r_a77e7b69", "Extensor digiti minimi.r"),
   },
   {
     id: "atlas_extensor_digitorum_longus_on_fibula__99eb4190",
@@ -599,7 +599,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_digitorum_longus_on_fibula__99eb4190", "Extensor digitorum longus on fibula and interosseus membran"),
   },
   {
     id: "atlas_extensor_digitorum_longus_on_fibula__7151b144",
@@ -610,7 +610,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_digitorum_longus_on_fibula__7151b144", "Extensor digitorum longus on fibula and interosseus membrane.r"),
   },
   {
     id: "atlas_extensor_digitorum_longus_on_lat_sur_7c00b851",
@@ -621,7 +621,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_digitorum_longus_on_lat_sur_7c00b851", "Extensor digitorum longus on lat. surf of lat.condyle.r"),
   },
   {
     id: "atlas_extensor_digitorum_longus_r_cf20b7e2",
@@ -632,7 +632,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_digitorum_longus_r_cf20b7e2", "Extensor digitorum longus.r"),
   },
   {
     id: "atlas_extensor_hallucis_brevis_on_dorsal_s_749b7bf3",
@@ -643,7 +643,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_hallucis_brevis_on_dorsal_s_749b7bf3", "Extensor hallucis brevis on dorsal surface of calcaneus.r"),
   },
   {
     id: "atlas_extensor_hallucis_brevis_r_f9c5ce16",
@@ -654,7 +654,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_hallucis_brevis_r_f9c5ce16", "Extensor hallucis brevis.r"),
   },
   {
     id: "atlas_extensor_hallucis_longus_on_fibula_a_8a375b0d",
@@ -665,7 +665,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_hallucis_longus_on_fibula_a_8a375b0d", "Extensor hallucis longus on fibula and interosseus membrane.r"),
   },
   {
     id: "atlas_extensor_hallucis_longus_r_40a324dd",
@@ -676,7 +676,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_hallucis_longus_r_40a324dd", "Extensor hallucis longus.r"),
   },
   {
     id: "atlas_extensor_indicis_ulnar_insertion_r_809c9a2f",
@@ -687,7 +687,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_indicis_ulnar_insertion_r_809c9a2f", "Extensor indicis-Ulnar insertion.r"),
   },
   {
     id: "atlas_extensor_indicis_r_47985a2f",
@@ -698,7 +698,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_indicis_r_47985a2f", "Extensor indicis.r"),
   },
   {
     id: "atlas_extensor_pollicis_brevis_ulnar_inser_9f5929e9",
@@ -709,7 +709,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_pollicis_brevis_ulnar_inser_9f5929e9", "Extensor pollicis brevis-Ulnar insertion.r"),
   },
   {
     id: "atlas_extensor_pollicis_brevis_r_622e7eb6",
@@ -720,7 +720,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_pollicis_brevis_r_622e7eb6", "Extensor pollicis brevis.r"),
   },
   {
     id: "atlas_extensor_pollicis_longus_ulnar_inser_b6bb1afe",
@@ -731,7 +731,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_pollicis_longus_ulnar_inser_b6bb1afe", "Extensor pollicis longus-Ulnar insertion.r"),
   },
   {
     id: "atlas_extensor_pollicis_longus_r_b8f110d8",
@@ -742,7 +742,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_extensor_pollicis_longus_r_b8f110d8", "Extensor pollicis longus.r"),
   },
   {
     id: "atlas_external_abdominal_oblique_muscle_il_ef830ec5",
@@ -753,7 +753,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_external_abdominal_oblique_muscle_il_ef830ec5", "External abdominal oblique muscle-Iliac insertion.r"),
   },
   {
     id: "atlas_external_anal_sphincter_r_91adc941",
@@ -764,7 +764,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_external_anal_sphincter_r_91adc941", "External anal sphincter.r"),
   },
   {
     id: "atlas_external_intercostal_muscles_r_024e74c4",
@@ -775,7 +775,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_external_intercostal_muscles_r_024e74c4", "External intercostal muscles.r"),
   },
   {
     id: "atlas_fascia_lata_r_d92bb3d0",
@@ -786,7 +786,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_fascia_lata_r_d92bb3d0", "Fascia lata.r"),
   },
   {
     id: "atlas_fibula_r_a2845080",
@@ -797,7 +797,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_fibula_r_a2845080", "Fibula.r"),
   },
   {
     id: "atlas_fibularis_brevis_on_lateral_side_of__ac2e1f7c",
@@ -808,7 +808,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_fibularis_brevis_on_lateral_side_of__ac2e1f7c", "Fibularis brevis on lateral side of fibula.r"),
   },
   {
     id: "atlas_fibularis_brevis_r_67f770a1",
@@ -819,7 +819,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_fibularis_brevis_r_67f770a1", "Fibularis brevis.r"),
   },
   {
     id: "atlas_fibularis_longus_on_lateral_side_of__4116fea4",
@@ -830,7 +830,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_fibularis_longus_on_lateral_side_of__4116fea4", "Fibularis longus on lateral side of fibula.r"),
   },
   {
     id: "atlas_fibularis_tertius_on_tuberosity_of_f_9b608e30",
@@ -841,7 +841,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_fibularis_tertius_on_tuberosity_of_f_9b608e30", "Fibularis tertius on tuberosity of fifth metatarsal bone.r"),
   },
   {
     id: "atlas_fibularis_tertius_origin_a1b2b09b",
@@ -852,7 +852,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_fibularis_tertius_origin_a1b2b09b", "Fibularis tertius-Origin"),
   },
   {
     id: "atlas_fibularis_tertius_origin_001_bcc13cf2",
@@ -863,7 +863,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_fibularis_tertius_origin_001_bcc13cf2", "Fibularis tertius-Origin.001"),
   },
   {
     id: "atlas_fibularis_tertius_r_065a33a8",
@@ -874,7 +874,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_fibularis_tertius_r_065a33a8", "Fibularis tertius.r"),
   },
   {
     id: "atlas_flexor_carpi_ulnaris_insertion_r_74b61904",
@@ -885,7 +885,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_carpi_ulnaris_insertion_r_74b61904", "Flexor carpi ulnaris-Insertion.r"),
   },
   {
     id: "atlas_flexor_digiti_minimi_of_foot_on_5th__5db99b0b",
@@ -896,7 +896,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digiti_minimi_of_foot_on_5th__5db99b0b", "Flexor digiti minimi of foot on 5th proximal phalanx.r"),
   },
   {
     id: "atlas_flexor_digiti_minimi_of_foot_r_919aed68",
@@ -907,7 +907,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digiti_minimi_of_foot_r_919aed68", "Flexor digiti minimi of foot.r"),
   },
   {
     id: "atlas_flexor_digiti_minimi_of_hand_r_07586780",
@@ -918,7 +918,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digiti_minimi_of_hand_r_07586780", "Flexor digiti minimi of hand.r"),
   },
   {
     id: "atlas_flexor_digitorum_brevis_on_3d_medial_97cc2bab",
@@ -929,7 +929,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_brevis_on_3d_medial_97cc2bab", "Flexor digitorum brevis on 3d medial phalanx.r"),
   },
   {
     id: "atlas_flexor_digitorum_brevis_on_medial_pr_0bc37050",
@@ -940,7 +940,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_brevis_on_medial_pr_0bc37050", "Flexor digitorum brevis on medial process of calcaneal tube"),
   },
   {
     id: "atlas_flexor_digitorum_brevis_on_medial_pr_0bf93c52",
@@ -951,7 +951,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_brevis_on_medial_pr_0bf93c52", "Flexor digitorum brevis on medial process of calcaneal tubero.r"),
   },
   {
     id: "atlas_flexor_digitorum_longus_on_1st_dista_049c0a33",
@@ -962,7 +962,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_longus_on_1st_dista_049c0a33", "Flexor digitorum longus on 1st distal phalanx.r"),
   },
   {
     id: "atlas_flexor_digitorum_longus_on_medial_th_e665098b",
@@ -973,7 +973,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_longus_on_medial_th_e665098b", "Flexor digitorum longus on medial third of post. tibial sur"),
   },
   {
     id: "atlas_flexor_digitorum_longus_on_medial_th_e2a93c96",
@@ -984,7 +984,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_longus_on_medial_th_e2a93c96", "Flexor digitorum longus on medial third of post. tibial surf.r"),
   },
   {
     id: "atlas_flexor_digitorum_longus_r_b028cfd8",
@@ -995,7 +995,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_longus_r_b028cfd8", "Flexor digitorum longus.r"),
   },
   {
     id: "atlas_flexor_digitorum_profundus_r_f5609fa6",
@@ -1006,7 +1006,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_profundus_r_f5609fa6", "Flexor digitorum profundus.r"),
   },
   {
     id: "atlas_flexor_digitorum_superficialis_radia_28f48b74",
@@ -1017,7 +1017,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_superficialis_radia_28f48b74", "Flexor digitorum superficialis-Radial insertion.r"),
   },
   {
     id: "atlas_flexor_digitorum_superficialis_middl_2f3cd279",
@@ -1028,7 +1028,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_superficialis_middl_2f3cd279", "Flexor digitorum superficialis-middle phalanx of 2d finger."),
   },
   {
     id: "atlas_flexor_digitorum_superficialis_middl_193f5153",
@@ -1039,7 +1039,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_superficialis_middl_193f5153", "Flexor digitorum superficialis-middle phalanx of 2d finger.r"),
   },
   {
     id: "atlas_flexor_digitorum_superficialis_middl_f893f1ac",
@@ -1050,7 +1050,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_superficialis_middl_f893f1ac", "Flexor digitorum superficialis-middle phalanx of 3d finger."),
   },
   {
     id: "atlas_flexor_digitorum_superficialis_middl_5dc94ca4",
@@ -1061,7 +1061,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_digitorum_superficialis_middl_5dc94ca4", "Flexor digitorum superficialis-middle phalanx of 3d finger.r"),
   },
   {
     id: "atlas_flexor_hallucis_longus_on_post_fibul_12287ca5",
@@ -1072,7 +1072,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_hallucis_longus_on_post_fibul_12287ca5", "Flexor hallucis longus on post. fibular surf.r"),
   },
   {
     id: "atlas_flexor_hallucis_longus_r_37e9cbf1",
@@ -1083,7 +1083,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_hallucis_longus_r_37e9cbf1", "Flexor hallucis longus.r"),
   },
   {
     id: "atlas_flexor_pollicis_longus_radial_insert_721bf1f7",
@@ -1094,7 +1094,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_pollicis_longus_radial_insert_721bf1f7", "Flexor pollicis longus-Radial insertion.r"),
   },
   {
     id: "atlas_flexor_pollicis_longus_r_e068c7ea",
@@ -1105,7 +1105,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_flexor_pollicis_longus_r_e068c7ea", "Flexor pollicis longus.r"),
   },
   {
     id: "atlas_geniohyoid_muscle_r_90f77a4d",
@@ -1116,7 +1116,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_geniohyoid_muscle_r_90f77a4d", "Geniohyoid muscle.r"),
   },
   {
     id: "atlas_gluteus_medius_on_greater_trochanter_cc517215",
@@ -1127,7 +1127,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_gluteus_medius_on_greater_trochanter_cc517215", "Gluteus medius on greater trochanter.l.001"),
   },
   {
     id: "atlas_gracilis_muscle_pubic_insertion_r_3568d7dc",
@@ -1138,7 +1138,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_gracilis_muscle_pubic_insertion_r_3568d7dc", "Gracilis muscle-Pubic insertion.r"),
   },
   {
     id: "atlas_gracilis_on_patte_d_oie_r_c1543752",
@@ -1149,7 +1149,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_gracilis_on_patte_d_oie_r_c1543752", "Gracilis on 'patte d'oie'.r"),
   },
   {
     id: "atlas_humeral_head_of_extensor_carpi_ulnar_50ace324",
@@ -1160,7 +1160,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_humeral_head_of_extensor_carpi_ulnar_50ace324", "Humeral head of extensor carpi ulnaris-Insertion.r"),
   },
   {
     id: "atlas_humeral_head_of_extensor_carpi_ulnar_2a3350a5",
@@ -1171,7 +1171,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_humeral_head_of_extensor_carpi_ulnar_2a3350a5", "Humeral head of extensor carpi ulnaris.r"),
   },
   {
     id: "atlas_humeral_head_of_flexor_carpi_ulnaris_876e7da1",
@@ -1182,7 +1182,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_humeral_head_of_flexor_carpi_ulnaris_876e7da1", "Humeral head of flexor carpi ulnaris.r"),
   },
   {
     id: "atlas_iliococcygeus_muscle_r_f5772056",
@@ -1193,7 +1193,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_iliococcygeus_muscle_r_f5772056", "Iliococcygeus muscle.r"),
   },
   {
     id: "atlas_iliocostalis_colli_muscle_r_03f47fb3",
@@ -1204,7 +1204,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_iliocostalis_colli_muscle_r_03f47fb3", "Iliocostalis colli muscle.r"),
   },
   {
     id: "atlas_iliopsoas_ending_on_the_lesser_troch_bc5d086b",
@@ -1215,7 +1215,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_iliopsoas_ending_on_the_lesser_troch_bc5d086b", "Iliopsoas ending on the lesser trochanter.r"),
   },
   {
     id: "atlas_inferior_head_of_lateral_pterygoid_m_488260eb",
@@ -1226,7 +1226,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_inferior_head_of_lateral_pterygoid_m_488260eb", "Inferior head of lateral pterygoid muscle.r"),
   },
   {
     id: "atlas_inferior_nasal_concha_bone_r_80c39c10",
@@ -1237,7 +1237,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_inferior_nasal_concha_bone_r_80c39c10", "Inferior nasal concha bone.r"),
   },
   {
     id: "atlas_inferior_oblique_muscle_r_df70550e",
@@ -1248,7 +1248,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_inferior_oblique_muscle_r_df70550e", "Inferior oblique muscle.r"),
   },
   {
     id: "atlas_inferior_rectus_muscle_r_c98a28bb",
@@ -1259,7 +1259,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_inferior_rectus_muscle_r_c98a28bb", "Inferior rectus muscle.r"),
   },
   {
     id: "atlas_inferior_tarsus_r_fe89cdb1",
@@ -1270,7 +1270,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_inferior_tarsus_r_fe89cdb1", "Inferior tarsus.r"),
   },
   {
     id: "atlas_infraspinatus_muscle_humeral_inserti_562477a9",
@@ -1281,7 +1281,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_infraspinatus_muscle_humeral_inserti_562477a9", "Infraspinatus muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_infraspinatus_muscle_scapular_insert_cbd4353b",
@@ -1292,7 +1292,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_infraspinatus_muscle_scapular_insert_cbd4353b", "Infraspinatus muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_innermost_intercostal_muscles_r_bd0ea2e8",
@@ -1303,7 +1303,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_innermost_intercostal_muscles_r_bd0ea2e8", "Innermost intercostal muscles.r"),
   },
   {
     id: "atlas_internal_abdominal_oblique_muscle_il_45b42876",
@@ -1314,7 +1314,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_internal_abdominal_oblique_muscle_il_45b42876", "Internal abdominal oblique muscle-Iliac insertion.r"),
   },
   {
     id: "atlas_internal_abdominal_oblique_r_7656165c",
@@ -1325,7 +1325,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_internal_abdominal_oblique_r_7656165c", "Internal abdominal oblique.r"),
   },
   {
     id: "atlas_internal_intercosatlis_muscles_r_7eb405ef",
@@ -1336,7 +1336,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_internal_intercosatlis_muscles_r_7eb405ef", "Internal intercosatlis muscles.r"),
   },
   {
     id: "atlas_interosseus_membrane_of_leg_r_b30da720",
@@ -1347,7 +1347,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_interosseus_membrane_of_leg_r_b30da720", "Interosseus membrane of leg.r"),
   },
   {
     id: "atlas_interspinales_colli_muscles_r_97f17235",
@@ -1358,7 +1358,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_interspinales_colli_muscles_r_97f17235", "Interspinales colli muscles.r"),
   },
   {
     id: "atlas_interspinales_lumborum_muscles_r_15009cb2",
@@ -1369,7 +1369,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_interspinales_lumborum_muscles_r_15009cb2", "Interspinales lumborum muscles.r"),
   },
   {
     id: "atlas_interspinales_thoracis_muscle_r_86b35e4f",
@@ -1380,7 +1380,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_interspinales_thoracis_muscle_r_86b35e4f", "Interspinales thoracis muscle.r"),
   },
   {
     id: "atlas_intervertebral_disc_c2_c3_e9f2e8c4",
@@ -1391,7 +1391,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_c2_c3_e9f2e8c4", "Intervertebral disc C2-C3"),
   },
   {
     id: "atlas_intervertebral_disc_c3_c4_e51966b1",
@@ -1402,7 +1402,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_c3_c4_e51966b1", "Intervertebral disc C3-C4"),
   },
   {
     id: "atlas_intervertebral_disc_c4_c5_1a122365",
@@ -1413,7 +1413,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_c4_c5_1a122365", "Intervertebral disc C4-C5"),
   },
   {
     id: "atlas_intervertebral_disc_c5_c6_39dbde56",
@@ -1424,7 +1424,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_c5_c6_39dbde56", "Intervertebral disc C5-C6"),
   },
   {
     id: "atlas_intervertebral_disc_c6_c7_87536aac",
@@ -1435,7 +1435,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_c6_c7_87536aac", "Intervertebral disc C6-C7"),
   },
   {
     id: "atlas_intervertebral_disc_c7_t1_623cf6a0",
@@ -1446,7 +1446,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_c7_t1_623cf6a0", "Intervertebral disc C7-T1"),
   },
   {
     id: "atlas_intervertebral_disc_l1_l2_c10e90aa",
@@ -1457,7 +1457,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_l1_l2_c10e90aa", "Intervertebral disc L1-L2"),
   },
   {
     id: "atlas_intervertebral_disc_l2_l3_ac930073",
@@ -1468,7 +1468,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_l2_l3_ac930073", "Intervertebral disc L2-L3"),
   },
   {
     id: "atlas_intervertebral_disc_l3_l4_bdf9d7c5",
@@ -1479,7 +1479,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_l3_l4_bdf9d7c5", "Intervertebral disc L3-L4"),
   },
   {
     id: "atlas_intervertebral_disc_l4_l5_260f550f",
@@ -1490,7 +1490,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_l4_l5_260f550f", "Intervertebral disc L4-L5"),
   },
   {
     id: "atlas_intervertebral_disc_l5_s1_80789ffd",
@@ -1501,7 +1501,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_l5_s1_80789ffd", "Intervertebral disc L5-S1"),
   },
   {
     id: "atlas_intervertebral_disc_t1_t2_1f9b570c",
@@ -1512,7 +1512,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t1_t2_1f9b570c", "Intervertebral disc T1-T2"),
   },
   {
     id: "atlas_intervertebral_disc_t10_t11_68b0a2de",
@@ -1523,7 +1523,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t10_t11_68b0a2de", "Intervertebral disc T10-T11"),
   },
   {
     id: "atlas_intervertebral_disc_t11_t12_e0f79b00",
@@ -1534,7 +1534,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t11_t12_e0f79b00", "Intervertebral disc T11-T12"),
   },
   {
     id: "atlas_intervertebral_disc_t12_l1_5710f59d",
@@ -1545,7 +1545,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t12_l1_5710f59d", "Intervertebral disc T12-L1"),
   },
   {
     id: "atlas_intervertebral_disc_t2_t3_22b6d594",
@@ -1556,7 +1556,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t2_t3_22b6d594", "Intervertebral disc T2-T3"),
   },
   {
     id: "atlas_intervertebral_disc_t3_t4_d153d2cc",
@@ -1567,7 +1567,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t3_t4_d153d2cc", "Intervertebral disc T3-T4"),
   },
   {
     id: "atlas_intervertebral_disc_t4_t5_28bd6ab8",
@@ -1578,7 +1578,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t4_t5_28bd6ab8", "Intervertebral disc T4-T5"),
   },
   {
     id: "atlas_intervertebral_disc_t5_t6_ebf1fa7f",
@@ -1589,7 +1589,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t5_t6_ebf1fa7f", "Intervertebral disc T5-T6"),
   },
   {
     id: "atlas_intervertebral_disc_t6_t7_e188d9ee",
@@ -1600,7 +1600,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t6_t7_e188d9ee", "Intervertebral disc T6-T7"),
   },
   {
     id: "atlas_intervertebral_disc_t7_t8_18e269bd",
@@ -1611,7 +1611,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t7_t8_18e269bd", "Intervertebral disc T7-T8"),
   },
   {
     id: "atlas_intervertebral_disc_t8_t9_6fe8762f",
@@ -1622,7 +1622,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t8_t9_6fe8762f", "Intervertebral disc T8-T9"),
   },
   {
     id: "atlas_intervertebral_disc_t9_t10_6b49099f",
@@ -1633,7 +1633,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_intervertebral_disc_t9_t10_6b49099f", "Intervertebral disc T9-T10"),
   },
   {
     id: "atlas_l1_52b1773e",
@@ -1644,7 +1644,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_l1_52b1773e", "L1"),
   },
   {
     id: "atlas_l2_a58b12bf",
@@ -1655,7 +1655,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_l2_a58b12bf", "L2"),
   },
   {
     id: "atlas_l3_c6cacbbe",
@@ -1666,7 +1666,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_l3_c6cacbbe", "L3"),
   },
   {
     id: "atlas_l4_08ade9e0",
@@ -1677,7 +1677,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_l4_08ade9e0", "L4"),
   },
   {
     id: "atlas_l5_3a4b083c",
@@ -1688,7 +1688,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_l5_3a4b083c", "L5"),
   },
   {
     id: "atlas_lacrimal_bone_r_c0584e89",
@@ -1699,7 +1699,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_lacrimal_bone_r_c0584e89", "LAcrimal bone.r"),
   },
   {
     id: "atlas_lateral_head_of_flexor_hallucis_brev_88e375d5",
@@ -1710,7 +1710,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_lateral_head_of_flexor_hallucis_brev_88e375d5", "Lateral head of flexor hallucis brevis on medial cuneiform."),
   },
   {
     id: "atlas_lateral_head_of_flexor_hallucis_brev_be943aec",
@@ -1721,7 +1721,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_lateral_head_of_flexor_hallucis_brev_be943aec", "Lateral head of flexor hallucis brevis on medial cuneiform..001"),
   },
   {
     id: "atlas_lateral_head_of_flexor_hallucis_brev_22307aa9",
@@ -1732,7 +1732,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_lateral_head_of_flexor_hallucis_brev_22307aa9", "Lateral head of flexor hallucis brevis.r"),
   },
   {
     id: "atlas_lateral_head_of_gastrocnemius_on_lat_d7a53202",
@@ -1743,7 +1743,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_lateral_head_of_gastrocnemius_on_lat_d7a53202", "Lateral head of gastrocnemius on lat. supracondylar tubercl"),
   },
   {
     id: "atlas_lateral_head_of_gastrocnemius_on_lat_8d9f0f8d",
@@ -1754,7 +1754,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_lateral_head_of_gastrocnemius_on_lat_8d9f0f8d", "Lateral head of gastrocnemius on lat. supracondylar tubercle.r"),
   },
   {
     id: "atlas_lateral_head_of_triceps_brachii_hume_a5d1c7b8",
@@ -1765,7 +1765,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_lateral_head_of_triceps_brachii_hume_a5d1c7b8", "Lateral head of triceps brachii-Humeral insertion.r"),
   },
   {
     id: "atlas_lateral_rectus_muscle_r_0ef80b22",
@@ -1776,7 +1776,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_lateral_rectus_muscle_r_0ef80b22", "Lateral rectus muscle.r"),
   },
   {
     id: "atlas_latissimus_dorsi_muscle_r_a070e41e",
@@ -1787,7 +1787,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_latissimus_dorsi_muscle_r_a070e41e", "Latissimus dorsi muscle'.r"),
   },
   {
     id: "atlas_latissimus_dorsi_muscle_l_001_7bd4f011",
@@ -1798,7 +1798,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_latissimus_dorsi_muscle_l_001_7bd4f011", "Latissimus dorsi muscle.l.001"),
   },
   {
     id: "atlas_latissimus_dorsi_on_apex_of_the_scap_83328ed8",
@@ -1809,7 +1809,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_latissimus_dorsi_on_apex_of_the_scap_83328ed8", "Latissimus dorsi on apex of the scapula.r"),
   },
   {
     id: "atlas_latissimus_dorsi_iliac_insertion_r_fbd5c83d",
@@ -1820,7 +1820,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_latissimus_dorsi_iliac_insertion_r_fbd5c83d", "Latissimus dorsi-Iliac insertion.r"),
   },
   {
     id: "atlas_left_parietal_bone_c407c491",
@@ -1831,7 +1831,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_left_parietal_bone_c407c491", "Left parietal bone"),
   },
   {
     id: "atlas_levator_ani_pubic_and_ischiatic_inse_3ea30fe1",
@@ -1842,7 +1842,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_levator_ani_pubic_and_ischiatic_inse_3ea30fe1", "Levator ani-Pubic and ischiatic insertions.r"),
   },
   {
     id: "atlas_levator_palpebrae_superioris_r_5e4fb236",
@@ -1853,7 +1853,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_levator_palpebrae_superioris_r_5e4fb236", "Levator palpebrae superioris.r"),
   },
   {
     id: "atlas_levator_scapulae_scapular_insertion__3d4bb546",
@@ -1864,7 +1864,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_levator_scapulae_scapular_insertion__3d4bb546", "Levator scapulae-Scapular insertion.r"),
   },
   {
     id: "atlas_levator_scapulae_r_f1bc2e8a",
@@ -1875,7 +1875,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_levator_scapulae_r_f1bc2e8a", "Levator scapulae.r"),
   },
   {
     id: "atlas_levatores_breves_costarum_r_2dc42eed",
@@ -1886,7 +1886,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_levatores_breves_costarum_r_2dc42eed", "Levatores breves costarum.r"),
   },
   {
     id: "atlas_levatores_longi_costarum_r_0b887fc9",
@@ -1897,7 +1897,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_levatores_longi_costarum_r_0b887fc9", "Levatores longi costarum.r"),
   },
   {
     id: "atlas_linea_alba_eeb055b3",
@@ -1908,7 +1908,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_linea_alba_eeb055b3", "Linea alba"),
   },
   {
     id: "atlas_long_head_of_biceps_femoris_muscle_i_69d2859a",
@@ -1919,7 +1919,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_long_head_of_biceps_femoris_muscle_i_69d2859a", "Long head of biceps femoris muscle-Ischiatic insertion.r"),
   },
   {
     id: "atlas_long_head_of_biceps_femoris_on_fibul_ed8ca122",
@@ -1930,7 +1930,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_long_head_of_biceps_femoris_on_fibul_ed8ca122", "Long head of biceps femoris on fibular head.r"),
   },
   {
     id: "atlas_longissimus_capitis_r_49697928",
@@ -1941,7 +1941,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_longissimus_capitis_r_49697928", "Longissimus capitis.r"),
   },
   {
     id: "atlas_longissimus_colli_muscle_r_3ed16123",
@@ -1952,7 +1952,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_longissimus_colli_muscle_r_3ed16123", "Longissimus colli muscle.r"),
   },
   {
     id: "atlas_longissimus_thoracis_r_9a6c4246",
@@ -1963,7 +1963,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_longissimus_thoracis_r_9a6c4246", "Longissimus thoracis.r"),
   },
   {
     id: "atlas_longus_capitis_muscle_r_4f1d6b06",
@@ -1974,7 +1974,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_longus_capitis_muscle_r_4f1d6b06", "Longus capitis muscle.r"),
   },
   {
     id: "atlas_longus_colli_muscle_r_d3faa702",
@@ -1985,7 +1985,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_longus_colli_muscle_r_d3faa702", "Longus colli muscle.r"),
   },
   {
     id: "atlas_medial_head_of_flexor_hallucis_brevi_ad7a8f15",
@@ -1996,7 +1996,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_medial_head_of_flexor_hallucis_brevi_ad7a8f15", "Medial head of flexor hallucis brevis.r"),
   },
   {
     id: "atlas_medial_head_of_gastrocnemius_on_med__9d2eb188",
@@ -2007,7 +2007,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_medial_head_of_gastrocnemius_on_med__9d2eb188", "Medial head of gastrocnemius on med. supracondylar tubercle.r"),
   },
   {
     id: "atlas_medial_head_of_triceps_brachii_humer_e40d0b57",
@@ -2018,7 +2018,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_medial_head_of_triceps_brachii_humer_e40d0b57", "Medial head of triceps brachii-Humeral insertion.r"),
   },
   {
     id: "atlas_medial_pterygoid_muscle_r_2f7ede96",
@@ -2029,7 +2029,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_medial_pterygoid_muscle_r_2f7ede96", "Medial pterygoid muscle.r"),
   },
   {
     id: "atlas_medial_rectus_muscle_r_ff5fdc86",
@@ -2040,7 +2040,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_medial_rectus_muscle_r_ff5fdc86", "Medial rectus muscle.r"),
   },
   {
     id: "atlas_multifidus_colli_muscle_r_229714f1",
@@ -2051,7 +2051,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_multifidus_colli_muscle_r_229714f1", "Multifidus colli muscle.r"),
   },
   {
     id: "atlas_multifidus_lumborum_r_cf6909f0",
@@ -2062,7 +2062,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_multifidus_lumborum_r_cf6909f0", "Multifidus lumborum.r"),
   },
   {
     id: "atlas_multifidus_thoracis_r_83cf1c0e",
@@ -2073,7 +2073,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_multifidus_thoracis_r_83cf1c0e", "Multifidus thoracis.r"),
   },
   {
     id: "atlas_mylohyoid_muscle_r_44db4053",
@@ -2084,7 +2084,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_mylohyoid_muscle_r_44db4053", "Mylohyoid muscle.r"),
   },
   {
     id: "atlas_oblique_head_of_adductor_hallucis_on_ad3835a3",
@@ -2095,7 +2095,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_oblique_head_of_adductor_hallucis_on_ad3835a3", "Oblique head of adductor hallucis on 3rd metatarsal base.r"),
   },
   {
     id: "atlas_oblique_head_of_adductor_hallucis_on_2563243f",
@@ -2106,7 +2106,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_oblique_head_of_adductor_hallucis_on_2563243f", "Oblique head of adductor hallucis on cuboid bone.r"),
   },
   {
     id: "atlas_oblique_head_of_adductor_hallucis_r_b66ba198",
@@ -2117,7 +2117,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_oblique_head_of_adductor_hallucis_r_b66ba198", "Oblique head of adductor hallucis.r"),
   },
   {
     id: "atlas_oblique_head_of_adductor_policis_bre_57a81bdb",
@@ -2128,7 +2128,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_oblique_head_of_adductor_policis_bre_57a81bdb", "Oblique head of adductor policis brevis.r"),
   },
   {
     id: "atlas_obliquus_inferior_capitis_muscle_r_95136e0e",
@@ -2139,7 +2139,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_obliquus_inferior_capitis_muscle_r_95136e0e", "Obliquus inferior capitis muscle.r"),
   },
   {
     id: "atlas_obliquus_superior_capitis_muscle_r_270bdc04",
@@ -2150,7 +2150,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_obliquus_superior_capitis_muscle_r_270bdc04", "Obliquus superior capitis muscle.r"),
   },
   {
     id: "atlas_obturator_externus_on_obturator_memb_705025fd",
@@ -2161,7 +2161,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_obturator_externus_on_obturator_memb_705025fd", "Obturator externus on obturator membrane.r"),
   },
   {
     id: "atlas_obturator_externus_r_093dc41e",
@@ -2172,7 +2172,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_obturator_externus_r_093dc41e", "Obturator externus.r"),
   },
   {
     id: "atlas_obturator_internus_pelvic_insertion__fa648da3",
@@ -2183,7 +2183,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_obturator_internus_pelvic_insertion__fa648da3", "Obturator internus-Pelvic insertion.r"),
   },
   {
     id: "atlas_occipitalis_r_c2bdd772",
@@ -2194,7 +2194,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_occipitalis_r_c2bdd772", "Occipitalis.r"),
   },
   {
     id: "atlas_opponens_digiti_minimi_of_foot_on_5t_36143590",
@@ -2205,7 +2205,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_opponens_digiti_minimi_of_foot_on_5t_36143590", "Opponens digiti minimi of foot on 5th metatarsal bone.r"),
   },
   {
     id: "atlas_opponens_digiti_minimi_of_foot_r_db71fce8",
@@ -2216,7 +2216,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_opponens_digiti_minimi_of_foot_r_db71fce8", "Opponens digiti minimi of foot.r"),
   },
   {
     id: "atlas_opponens_digiti_minimi_of_hand_r_7c258f4e",
@@ -2227,7 +2227,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_opponens_digiti_minimi_of_hand_r_7c258f4e", "Opponens digiti minimi of hand.r"),
   },
   {
     id: "atlas_opponens_pollicis_muscle_r_1850a4bc",
@@ -2238,7 +2238,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_opponens_pollicis_muscle_r_1850a4bc", "Opponens pollicis muscle.r"),
   },
   {
     id: "atlas_origin_of_articularis_genus_r_85ebc333",
@@ -2249,7 +2249,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_origin_of_articularis_genus_r_85ebc333", "Origin of articularis genus.r"),
   },
   {
     id: "atlas_origin_of_psoas_minor_on_iliac_fossa_d611611c",
@@ -2260,7 +2260,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_origin_of_psoas_minor_on_iliac_fossa_d611611c", "Origin of psoas minor on Iliac fossa.r"),
   },
   {
     id: "atlas_origin_of_vastus_intermedius_r_846049d0",
@@ -2271,7 +2271,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_origin_of_vastus_intermedius_r_846049d0", "Origin of vastus intermedius.r"),
   },
   {
     id: "atlas_origin_of_vastus_lateralis_r_bd09e1e7",
@@ -2282,7 +2282,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_origin_of_vastus_lateralis_r_bd09e1e7", "Origin of vastus lateralis.r"),
   },
   {
     id: "atlas_origin_of_vastus_medialis_r_44c4ad4c",
@@ -2293,7 +2293,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_origin_of_vastus_medialis_r_44c4ad4c", "Origin of vastus medialis.r"),
   },
   {
     id: "atlas_palatine_bone_r_129618d9",
@@ -2304,7 +2304,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_palatine_bone_r_129618d9", "Palatine bone.r"),
   },
   {
     id: "atlas_palmar_interossei_muscles_of_hand_r_6ac17e27",
@@ -2315,7 +2315,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_palmar_interossei_muscles_of_hand_r_6ac17e27", "Palmar interossei muscles of hand.r"),
   },
   {
     id: "atlas_palmaris_longus_muscle_r_da3cad59",
@@ -2326,7 +2326,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_palmaris_longus_muscle_r_da3cad59", "Palmaris longus muscle.r"),
   },
   {
     id: "atlas_pectineus_muscle_on_medial_surface_o_0afe52d9",
@@ -2337,7 +2337,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pectineus_muscle_on_medial_surface_o_0afe52d9", "Pectineus muscle on medial surface od femur.r"),
   },
   {
     id: "atlas_pectineus_muscle_pubic_insertion_r_6517708f",
@@ -2348,7 +2348,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pectineus_muscle_pubic_insertion_r_6517708f", "Pectineus muscle-Pubic insertion.r"),
   },
   {
     id: "atlas_pectineus_muscle_r_9632d228",
@@ -2359,7 +2359,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pectineus_muscle_r_9632d228", "Pectineus muscle.r"),
   },
   {
     id: "atlas_pectoralis_major_muscle_clavicular_i_25190cac",
@@ -2370,7 +2370,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pectoralis_major_muscle_clavicular_i_25190cac", "Pectoralis major muscle-Clavicular insertion.r"),
   },
   {
     id: "atlas_pectoralis_major_muscle_humeral_inse_782e067b",
@@ -2381,7 +2381,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pectoralis_major_muscle_humeral_inse_782e067b", "Pectoralis major muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_pectoralis_minor_muscle_r_f973f846",
@@ -2392,7 +2392,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pectoralis_minor_muscle_r_f973f846", "Pectoralis minor muscle.r"),
   },
   {
     id: "atlas_plantar_interossei_muscles_on_3rd_me_7c5c498c",
@@ -2403,7 +2403,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_plantar_interossei_muscles_on_3rd_me_7c5c498c", "Plantar interossei muscles on 3rd metatarsal bone.r"),
   },
   {
     id: "atlas_plantar_interossei_muscles_on_4th_me_54172b1a",
@@ -2414,7 +2414,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_plantar_interossei_muscles_on_4th_me_54172b1a", "Plantar interossei muscles on 4th metatarsal bone.r"),
   },
   {
     id: "atlas_plantar_interossei_muscles_on_5th_me_15b99a66",
@@ -2425,7 +2425,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_plantar_interossei_muscles_on_5th_me_15b99a66", "Plantar interossei muscles on 5th metatarsal bone.r"),
   },
   {
     id: "atlas_plantar_interossei_muscles_r_b397d746",
@@ -2436,7 +2436,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_plantar_interossei_muscles_r_b397d746", "Plantar interossei muscles.r"),
   },
   {
     id: "atlas_plantaris_muscle_medially_to_the_lat_143de19a",
@@ -2447,7 +2447,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_plantaris_muscle_medially_to_the_lat_143de19a", "Plantaris muscle medially to the lateral gastrocnemius orig"),
   },
   {
     id: "atlas_plantaris_muscle_medially_to_the_lat_3ef61b75",
@@ -2458,7 +2458,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_plantaris_muscle_medially_to_the_lat_3ef61b75", "Plantaris muscle medially to the lateral gastrocnemius origin.r"),
   },
   {
     id: "atlas_plantaris_muscle_r_5a2fd02c",
@@ -2469,7 +2469,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_plantaris_muscle_r_5a2fd02c", "Plantaris muscle.r"),
   },
   {
     id: "atlas_popliteus_above_oblique_line_of_tibi_964800d5",
@@ -2480,7 +2480,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_popliteus_above_oblique_line_of_tibi_964800d5", "Popliteus above oblique line of tibia.r"),
   },
   {
     id: "atlas_popliteus_muscle_in_the_groove_for_p_a62d0a7d",
@@ -2491,7 +2491,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_popliteus_muscle_in_the_groove_for_p_a62d0a7d", "Popliteus muscle in the groove for popliteus muscle.r"),
   },
   {
     id: "atlas_popliteus_muscle_r_f65f8b2e",
@@ -2502,7 +2502,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_popliteus_muscle_r_f65f8b2e", "Popliteus muscle.r"),
   },
   {
     id: "atlas_posterior_belly_of_digastric_muscle__5570a2b8",
@@ -2513,7 +2513,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_posterior_belly_of_digastric_muscle__5570a2b8", "Posterior belly of digastric muscle.r"),
   },
   {
     id: "atlas_pronator_quadratus_radial_insertions_e8c06b94",
@@ -2524,7 +2524,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pronator_quadratus_radial_insertions_e8c06b94", "Pronator quadratus-Radial insertions.r"),
   },
   {
     id: "atlas_pronator_quadratus_ulnar_insertion_r_10f56e21",
@@ -2535,7 +2535,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pronator_quadratus_ulnar_insertion_r_10f56e21", "Pronator quadratus-Ulnar insertion.r"),
   },
   {
     id: "atlas_pronator_quadratus_r_33b146f5",
@@ -2546,7 +2546,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pronator_quadratus_r_33b146f5", "Pronator quadratus.r"),
   },
   {
     id: "atlas_pronator_teres_muscle_humeral_insert_d4d2d6a7",
@@ -2557,7 +2557,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pronator_teres_muscle_humeral_insert_d4d2d6a7", "Pronator teres muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_pronator_teres_radial_insertion_r_19f278c8",
@@ -2568,7 +2568,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pronator_teres_radial_insertion_r_19f278c8", "Pronator teres-Radial insertion.r"),
   },
   {
     id: "atlas_psoas_muscle_r_08af9941",
@@ -2579,7 +2579,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_psoas_muscle_r_08af9941", "Psoas muscle.r"),
   },
   {
     id: "atlas_pubococcygeus_muscle_r_a87d3b88",
@@ -2590,7 +2590,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pubococcygeus_muscle_r_a87d3b88", "Pubococcygeus muscle.r"),
   },
   {
     id: "atlas_puborectalis_muscle_r_9f43ed9b",
@@ -2601,7 +2601,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_puborectalis_muscle_r_9f43ed9b", "Puborectalis muscle.r"),
   },
   {
     id: "atlas_pyramidalis_muscle_r_9e122134",
@@ -2612,7 +2612,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_pyramidalis_muscle_r_9e122134", "Pyramidalis muscle.r"),
   },
   {
     id: "atlas_quadratus_lumborum_muscle_r_d64800b8",
@@ -2623,7 +2623,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_quadratus_lumborum_muscle_r_d64800b8", "Quadratus lumborum muscle.r"),
   },
   {
     id: "atlas_quadratus_plantae_muscle_on_plantar__df13f463",
@@ -2634,7 +2634,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_quadratus_plantae_muscle_on_plantar__df13f463", "Quadratus plantae muscle on plantar surface of calcaneus.r"),
   },
   {
     id: "atlas_quadratus_plantae_muscle_r_b7f4abc3",
@@ -2645,7 +2645,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_quadratus_plantae_muscle_r_b7f4abc3", "Quadratus plantae muscle.r"),
   },
   {
     id: "atlas_quadriceps_femoris_on_base_of_patell_0a32a9b6",
@@ -2656,7 +2656,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_quadriceps_femoris_on_base_of_patell_0a32a9b6", "Quadriceps femoris on base of patella.r"),
   },
   {
     id: "atlas_radial_head_of_flexor_digitorum_supe_a807f317",
@@ -2667,7 +2667,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_radial_head_of_flexor_digitorum_supe_a807f317", "Radial head of flexor digitorum superficialis.r"),
   },
   {
     id: "atlas_rectus_anterior_capitis_muscle_r_5be47d79",
@@ -2678,7 +2678,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_rectus_anterior_capitis_muscle_r_5be47d79", "Rectus anterior capitis muscle.r"),
   },
   {
     id: "atlas_rectus_lateralis_capitis_muscle_r_b3e01a83",
@@ -2689,7 +2689,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_rectus_lateralis_capitis_muscle_r_b3e01a83", "Rectus lateralis capitis muscle.r"),
   },
   {
     id: "atlas_rectus_posterior_major_capitis_muscl_0ce227e0",
@@ -2700,7 +2700,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_rectus_posterior_major_capitis_muscl_0ce227e0", "Rectus posterior major capitis muscle.r"),
   },
   {
     id: "atlas_rectus_posterior_minor_capitis_muscl_24396a21",
@@ -2711,7 +2711,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_rectus_posterior_minor_capitis_muscl_24396a21", "Rectus posterior minor capitis muscle.r"),
   },
   {
     id: "atlas_rhomboid_major_muscle_scapular_inser_5edfcd10",
@@ -2722,7 +2722,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_rhomboid_major_muscle_scapular_inser_5edfcd10", "Rhomboid major muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_rhomboid_minor_muscle_scapular_inser_a101c69c",
@@ -2733,7 +2733,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_rhomboid_minor_muscle_scapular_inser_a101c69c", "Rhomboid minor muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_rhomboid_minor_muscle_r_ccf407a3",
@@ -2744,7 +2744,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_rhomboid_minor_muscle_r_ccf407a3", "Rhomboid minor muscle.r"),
   },
   {
     id: "atlas_sacrum_fb87013e",
@@ -2755,7 +2755,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_sacrum_fb87013e", "Sacrum"),
   },
   {
     id: "atlas_sartorius_muscle_on_upper_anterior_i_a4219826",
@@ -2766,7 +2766,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_sartorius_muscle_on_upper_anterior_i_a4219826", "Sartorius muscle on upper anterior iliac spine.r"),
   },
   {
     id: "atlas_sartorius_on_patte_d_oie_r_114b15fb",
@@ -2777,7 +2777,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_sartorius_on_patte_d_oie_r_114b15fb", "Sartorius on 'patte d'oie'.r"),
   },
   {
     id: "atlas_scalene_anterior_muscle_r_1e3001ee",
@@ -2788,7 +2788,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_scalene_anterior_muscle_r_1e3001ee", "Scalene anterior muscle.r"),
   },
   {
     id: "atlas_scalenus_anterior_and_medius_r_5d70bb29",
@@ -2799,7 +2799,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_scalenus_anterior_and_medius_r_5d70bb29", "Scalenus anterior and medius.r"),
   },
   {
     id: "atlas_scalenus_posterior_r_55d63619",
@@ -2810,7 +2810,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_scalenus_posterior_r_55d63619", "Scalenus posterior.r"),
   },
   {
     id: "atlas_scapular_head_of_deltoid_muscle_scap_708240d7",
@@ -2821,7 +2821,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_scapular_head_of_deltoid_muscle_scap_708240d7", "Scapular head of deltoid muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_sclera_r_001_c2981b7e",
@@ -2832,7 +2832,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_sclera_r_001_c2981b7e", "Sclera.r.001"),
   },
   {
     id: "atlas_semispinalis_colli_muscle_r_9c7f0b23",
@@ -2843,7 +2843,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_semispinalis_colli_muscle_r_9c7f0b23", "Semispinalis colli muscle.r"),
   },
   {
     id: "atlas_semispinalis_thoracis_r_c50bcc85",
@@ -2854,7 +2854,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_semispinalis_thoracis_r_c50bcc85", "Semispinalis thoracis.r"),
   },
   {
     id: "atlas_serratus_anterior_muscle_scapular_in_6dfd93c8",
@@ -2865,7 +2865,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_serratus_anterior_muscle_scapular_in_6dfd93c8", "Serratus anterior muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_serratus_posterior_inferior_muscle_r_9aa86405",
@@ -2876,7 +2876,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_serratus_posterior_inferior_muscle_r_9aa86405", "Serratus posterior inferior muscle.r"),
   },
   {
     id: "atlas_serratus_posterior_superior_muscle_r_280a7fd8",
@@ -2887,7 +2887,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_serratus_posterior_superior_muscle_r_280a7fd8", "Serratus posterior superior muscle.r"),
   },
   {
     id: "atlas_sesamoid_bones_of_foot_r_9fe412a6",
@@ -2898,7 +2898,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_sesamoid_bones_of_foot_r_9fe412a6", "Sesamoid bones of foot.r"),
   },
   {
     id: "atlas_solear_on_solear_crest_on_fibular_he_5d9cd70e",
@@ -2909,7 +2909,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_solear_on_solear_crest_on_fibular_he_5d9cd70e", "Solear on solear crest on fibular head.r"),
   },
   {
     id: "atlas_solear_on_solear_crest_on_oblique_li_4d8bfebe",
@@ -2920,7 +2920,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_solear_on_solear_crest_on_oblique_li_4d8bfebe", "Solear on solear crest on oblique line.r"),
   },
   {
     id: "atlas_spinalis_capitis_muscle_r_e34954a0",
@@ -2931,7 +2931,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_spinalis_capitis_muscle_r_e34954a0", "Spinalis capitis muscle.r"),
   },
   {
     id: "atlas_spinalis_colli_muscle_r_c2d2b32d",
@@ -2942,7 +2942,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_spinalis_colli_muscle_r_c2d2b32d", "Spinalis colli muscle.r"),
   },
   {
     id: "atlas_splenius_colli_muscle_r_f5492178",
@@ -2953,7 +2953,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_splenius_colli_muscle_r_f5492178", "Splenius colli muscle.r"),
   },
   {
     id: "atlas_sternocleidomastoid_muscle_clavicula_e8140902",
@@ -2964,7 +2964,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_sternocleidomastoid_muscle_clavicula_e8140902", "Sternocleidomastoid muscle-Clavicular insertion.r"),
   },
   {
     id: "atlas_sternohyoid_muscle_r_fe62df9c",
@@ -2975,7 +2975,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_sternohyoid_muscle_r_fe62df9c", "Sternohyoid muscle.r"),
   },
   {
     id: "atlas_sternothyroid_muscle_r_de6ae1b7",
@@ -2986,7 +2986,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_sternothyroid_muscle_r_de6ae1b7", "Sternothyroid muscle.r"),
   },
   {
     id: "atlas_stylohyoid_muscle_r_0e1b5f38",
@@ -2997,7 +2997,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_stylohyoid_muscle_r_0e1b5f38", "Stylohyoid muscle.r"),
   },
   {
     id: "atlas_subclavius_muscle_clavicular_inserti_b83e8531",
@@ -3008,7 +3008,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_subclavius_muscle_clavicular_inserti_b83e8531", "Subclavius muscle-Clavicular insertion.r"),
   },
   {
     id: "atlas_subclavius_muscle_r_be17cbc9",
@@ -3019,7 +3019,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_subclavius_muscle_r_be17cbc9", "Subclavius muscle.r"),
   },
   {
     id: "atlas_subscapularis_muscle_humeral_inserti_0f7f187f",
@@ -3030,7 +3030,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_subscapularis_muscle_humeral_inserti_0f7f187f", "Subscapularis muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_subscapularis_muscle_scapular_insert_e7ead897",
@@ -3041,7 +3041,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_subscapularis_muscle_scapular_insert_e7ead897", "Subscapularis muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_superficial_head_of_pronator_teres_m_280b0596",
@@ -3052,7 +3052,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_superficial_head_of_pronator_teres_m_280b0596", "Superficial head of pronator teres muscle.r"),
   },
   {
     id: "atlas_superior_head_of_lateral_pterygoid_m_8ffe0ad2",
@@ -3063,7 +3063,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_superior_head_of_lateral_pterygoid_m_8ffe0ad2", "Superior head of lateral pterygoid muscle.r"),
   },
   {
     id: "atlas_superior_oblique_muscle_r_9137fd02",
@@ -3074,7 +3074,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_superior_oblique_muscle_r_9137fd02", "Superior oblique muscle.r"),
   },
   {
     id: "atlas_superior_rectus_muscle_r_cc8a2b7a",
@@ -3085,7 +3085,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_superior_rectus_muscle_r_cc8a2b7a", "Superior rectus muscle.r"),
   },
   {
     id: "atlas_superior_tarsus_r_ea000632",
@@ -3096,7 +3096,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_superior_tarsus_r_ea000632", "Superior tarsus.r"),
   },
   {
     id: "atlas_supinator_radial_insertion_r_eb0aca0a",
@@ -3107,7 +3107,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_supinator_radial_insertion_r_eb0aca0a", "Supinator-Radial insertion.r"),
   },
   {
     id: "atlas_supinator_ulnar_insertion_r_040b7d19",
@@ -3118,7 +3118,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_supinator_ulnar_insertion_r_040b7d19", "Supinator-Ulnar insertion.r"),
   },
   {
     id: "atlas_supinator_r_50dece6c",
@@ -3129,7 +3129,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_supinator_r_50dece6c", "Supinator.r"),
   },
   {
     id: "atlas_supraspinatus_muscle_humeral_inserti_582e5c60",
@@ -3140,7 +3140,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_supraspinatus_muscle_humeral_inserti_582e5c60", "Supraspinatus muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_supraspinatus_muscle_scapular_insert_901d9853",
@@ -3151,7 +3151,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_supraspinatus_muscle_scapular_insert_901d9853", "Supraspinatus muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_t1_e2398779",
@@ -3162,7 +3162,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t1_e2398779", "T1"),
   },
   {
     id: "atlas_t10_66c4ace7",
@@ -3173,7 +3173,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t10_66c4ace7", "T10"),
   },
   {
     id: "atlas_t11_1e0f94c2",
@@ -3184,7 +3184,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t11_1e0f94c2", "T11"),
   },
   {
     id: "atlas_t12_327e217e",
@@ -3195,7 +3195,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t12_327e217e", "T12"),
   },
   {
     id: "atlas_t2_f8cf5510",
@@ -3206,7 +3206,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t2_f8cf5510", "T2"),
   },
   {
     id: "atlas_t3_101beb6f",
@@ -3217,7 +3217,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t3_101beb6f", "T3"),
   },
   {
     id: "atlas_t4_0a80409a",
@@ -3228,7 +3228,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t4_0a80409a", "T4"),
   },
   {
     id: "atlas_t5_a39d900d",
@@ -3239,7 +3239,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t5_a39d900d", "T5"),
   },
   {
     id: "atlas_t6_ee77495c",
@@ -3250,7 +3250,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t6_ee77495c", "T6"),
   },
   {
     id: "atlas_t7_98b8503f",
@@ -3261,7 +3261,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t7_98b8503f", "T7"),
   },
   {
     id: "atlas_t8_f4e82d58",
@@ -3272,7 +3272,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t8_f4e82d58", "T8"),
   },
   {
     id: "atlas_t9_d9e9a583",
@@ -3283,7 +3283,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_t9_d9e9a583", "T9"),
   },
   {
     id: "atlas_temporal_bone_r_d28d5e33",
@@ -3294,7 +3294,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_temporal_bone_r_d28d5e33", "Temporal bone.r"),
   },
   {
     id: "atlas_temporoparietalis_muscle_r_4488937e",
@@ -3305,7 +3305,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_temporoparietalis_muscle_r_4488937e", "Temporoparietalis muscle.r"),
   },
   {
     id: "atlas_tensor_fasciae_latae_on_upper_anteri_51e07a2b",
@@ -3316,7 +3316,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_tensor_fasciae_latae_on_upper_anteri_51e07a2b", "Tensor fasciae latae on upper anterior iliac spine.r"),
   },
   {
     id: "atlas_teres_major_muscle_humeral_insertion_c559f237",
@@ -3327,7 +3327,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_teres_major_muscle_humeral_insertion_c559f237", "Teres major muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_teres_major_muscle_scapular_insertio_798d71da",
@@ -3338,7 +3338,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_teres_major_muscle_scapular_insertio_798d71da", "Teres major muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_teres_minor_muscle_humeral_insertion_f8e8a650",
@@ -3349,7 +3349,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_teres_minor_muscle_humeral_insertion_f8e8a650", "Teres minor muscle-Humeral insertion.r"),
   },
   {
     id: "atlas_teres_minor_muscle_scapular_insertio_c7bccc7e",
@@ -3360,7 +3360,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_teres_minor_muscle_scapular_insertio_c7bccc7e", "Teres minor muscle-Scapular insertion.r"),
   },
   {
     id: "atlas_thyrohyoid_muscle_r_690d7ebf",
@@ -3371,7 +3371,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_thyrohyoid_muscle_r_690d7ebf", "Thyrohyoid muscle.r"),
   },
   {
     id: "atlas_tibialis_anterior_on_lateral_surface_5316d112",
@@ -3382,7 +3382,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_tibialis_anterior_on_lateral_surface_5316d112", "Tibialis anterior on lateral surface of tibia.r"),
   },
   {
     id: "atlas_tibialis_posterior_muscle_r_7f7b2e54",
@@ -3393,7 +3393,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_tibialis_posterior_muscle_r_7f7b2e54", "Tibialis posterior muscle.r"),
   },
   {
     id: "atlas_tibialis_posterior_on_post_surface_o_1a307b7a",
@@ -3404,7 +3404,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_tibialis_posterior_on_post_surface_o_1a307b7a", "Tibialis posterior on post. surface of interosseus membrane"),
   },
   {
     id: "atlas_tibialis_posterior_on_post_surface_o_0a4fbf0e",
@@ -3415,7 +3415,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_tibialis_posterior_on_post_surface_o_0a4fbf0e", "Tibialis posterior on post. surface of interosseus membrane."),
   },
   {
     id: "atlas_transverse_abdominal_muscle_iliac_in_601d27d4",
@@ -3426,7 +3426,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_transverse_abdominal_muscle_iliac_in_601d27d4", "Transverse abdominal muscle-Iliac insertion.r"),
   },
   {
     id: "atlas_transverse_head_of_adductor_hallucis_a65a4e20",
@@ -3437,7 +3437,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_transverse_head_of_adductor_hallucis_a65a4e20", "Transverse head of adductor hallucis on 4th metatarsal head.r"),
   },
   {
     id: "atlas_transverse_head_of_adductor_hallucis_c8a2f0e7",
@@ -3448,7 +3448,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_transverse_head_of_adductor_hallucis_c8a2f0e7", "Transverse head of adductor hallucis.r"),
   },
   {
     id: "atlas_transverse_head_of_adductor_pollicis_a8480383",
@@ -3459,7 +3459,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_transverse_head_of_adductor_pollicis_a8480383", "Transverse head of adductor pollicis brevis.r"),
   },
   {
     id: "atlas_transversus_abdominis_muscle_r_c20d1664",
@@ -3470,7 +3470,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_transversus_abdominis_muscle_r_c20d1664", "Transversus abdominis muscle.r"),
   },
   {
     id: "atlas_transversus_thoracis_muscle_r_d3eeb8fd",
@@ -3481,7 +3481,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_transversus_thoracis_muscle_r_d3eeb8fd", "Transversus thoracis muscle.r"),
   },
   {
     id: "atlas_triceps_brachii_ulnar_insertion_r_7c16362e",
@@ -3492,7 +3492,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_triceps_brachii_ulnar_insertion_r_7c16362e", "Triceps brachii-Ulnar insertion.r"),
   },
   {
     id: "atlas_triceps_surae_on_calcaneal_tuberosit_6faee418",
@@ -3503,7 +3503,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_triceps_surae_on_calcaneal_tuberosit_6faee418", "Triceps surae on calcaneal tuberosity.r"),
   },
   {
     id: "atlas_ulnar_head_of_extensor_carpi_ulnaris_1d690ba6",
@@ -3514,7 +3514,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_ulnar_head_of_extensor_carpi_ulnaris_1d690ba6", "Ulnar head of extensor carpi ulnaris.r"),
   },
   {
     id: "atlas_ulnar_head_of_flexor_carpi_ulnaris_u_3cfe7073",
@@ -3525,7 +3525,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_ulnar_head_of_flexor_carpi_ulnaris_u_3cfe7073", "Ulnar head of flexor carpi ulnaris-Ulnar insertion.r"),
   },
   {
     id: "atlas_ulnar_head_of_flexor_carpi_ulnaris_r_af1399da",
@@ -3536,7 +3536,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_ulnar_head_of_flexor_carpi_ulnaris_r_af1399da", "Ulnar head of flexor carpi ulnaris.r"),
   },
   {
     id: "atlas_ventral_parts_of_lateral_intertransv_b72e1730",
@@ -3547,7 +3547,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_ventral_parts_of_lateral_intertransv_b72e1730", "Ventral parts of lateral intertransversarii lumborum muscles.r"),
   },
   {
     id: "atlas_vomer_d3e3e30b",
@@ -3558,7 +3558,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "box",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_vomer_d3e3e30b", "Vomer"),
   },
   {
     id: "atlas_dorsal_interossei_muscles_of_hand_r_afbc19ee",
@@ -3569,7 +3569,7 @@ export const ATLAS_MESH_NODES: MuscleMemoryNode[] = [
     isSurfaceForm: false,
     primitiveShape: "egg",
     atlasOnly: true,
-    details: ATLAS_REFERENCE_DETAILS,
+    details: getStructureDetails("atlas_dorsal_interossei_muscles_of_hand_r_afbc19ee", "dorsal interossei muscles of hand.r"),
   }
 ];
 
